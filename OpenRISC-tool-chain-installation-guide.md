@@ -215,4 +215,4 @@ Once it's cloned, go into the `mor1kx-dev-env` directory and run a set script wh
 
 > ./scripts/bash/setup.sh
 
-Once everything is set up you can see the [guide to using the system](https://github.com/juliusbaxter/mor1kx-dev-env/wiki/OpenRISC-SoC-usage-basics) which be a good test to see if everything is installed and set up correctly.
+Once everything is set up you can follow the [guide to using the system](https://github.com/juliusbaxter/mor1kx-dev-env/wiki/OpenRISC-SoC-usage-basics) to run some basic simulations.
