@@ -214,3 +214,5 @@ Clone this from the github repository into $HOME/or1k
 Once it's cloned, go into the `mor1kx-dev-env` directory and run a set script which will download the mor1kx core and set up a few other bits and pieces
 
 > ./scripts/bash/setup.sh
+
+Once everything is set up you can see the [guide to using the system](https://github.com/juliusbaxter/mor1kx-dev-env/wiki/OpenRISC-SoC-usage-basics) which be a good test to see if everything is installed and set up correctly.
