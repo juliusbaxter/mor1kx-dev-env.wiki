@@ -207,3 +207,9 @@ Inspecting the VCD we get:
 ![GTKWave showing SoC transmitting UART using interrupts](http://juliusbaxter.net/images/gtkwave-uart-irq.png)
 
 We can see much less activity on the UART's bus interface (the `ack` signal is no longer thrashing), and the IRQ line is now visible indicating when it finishes each character.
+
+# Build for FPGA
+
+At this stage you might like to attempt to build the SoC and run it on an FPGA.
+
+See [this guide for building and running the system on the DE0 Nano](https://github.com/juliusbaxter/mor1kx-dev-env/wiki/OpenRISC-SoC-on-FPGA).
