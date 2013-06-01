@@ -108,11 +108,11 @@ We can run arbitrary tests by specifying `TEST=<testname>` at runtime. For examp
 
 > make rtl-test TEST=or1k-simple VCD=1
 
-The software run by the processor in this test is in `mor1kx-dev-env/sw/tests/or1k/sim/or1k-basic.S`. It is just a C main() function. The C-runtime setup code is in `mor1kx-dev-env/sw/drivers/mor1kx/crt0.S`, an OR1K assembly file.
+The software run by the processor in this test is in `mor1kx-dev-env/sw/tests/or1k/sim/or1k-simple.c`. It is just a C main() function. The C-runtime setup code is in `mor1kx-dev-env/sw/drivers/mor1kx/crt0.S`, an OR1K assembly file.
 
 We can modify this file to printf something to the screen during simulation.
 
-Open up the `mor1kx-dev-env/sw/tests/or1k/sim/or1k-basic.S` file and add the following:
+Open up the `mor1kx-dev-env/sw/tests/or1k/sim/or1k-simple.c` file and add the following:
 
 * `#include "printf.h"`
 * In the main loop do:
