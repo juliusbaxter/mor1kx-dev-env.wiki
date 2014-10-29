@@ -119,7 +119,7 @@ The following commands will build the tool chain (starting in the `$HOME/or1k` d
 > ../or1k-src/configure --target=or1k-elf --prefix=/opt/or1k-toolchain --enable-shared --disable-itcl 
 > --disable-tk --disable-tcl --disable-winsup --disable-libgui --disable-rda --disable-sid 
 > --enable-sim --disable-or1ksim 
-> --enable-gdb  --with-sysroot --enable-newlib --enable-libgloss
+> --enable-gdb  --with-sysroot --enable-newlib --enable-libgloss --disable-werror
 
 > make
 
