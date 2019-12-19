@@ -1,3 +1,11 @@
+# Update!
+
+This following guide and the mor1kx-dev-env itself are rather dated now.
+
+First I'd suggest using a FuseSoC environment to simulate the mor1kx as documented here: https://github.com/openrisc/mor1kx/wiki/Setting-up-a-mor1kx-development-and-verification-environment
+
+Second for toolchain go to https://openrisc.io/software and there's links to the newlib toolchain for bare metal OpenRISC implementations.
+
 # Introduction
 
 This is a guide for installing the OpenRISC tool chain and various other tools for development of the mor1kx processor in its mor1kx-dev-env environment.
